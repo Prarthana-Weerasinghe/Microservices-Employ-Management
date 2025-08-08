@@ -1,0 +1,24 @@
+# IDEA-related files
+.idea/
+*.iml
+/shelf/
+/.idea/workspace.xml
+/dataSources/
+/dataSources.local.xml
+/httpRequests/
+
+# Java build outputs
+/target/
+/build/
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JAR/WAR files
+*.jar
+*.war
+*.ear
