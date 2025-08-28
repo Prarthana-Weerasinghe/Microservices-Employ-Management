@@ -23,7 +23,7 @@ A microservices project built with **Spring Boot** and **Spring Cloud**, demonst
 ## ⚙️ Setup & Run
 1. Clone the repository:
    ``
-   git clone https://github.com/<your-username>/<your-repo>.git
+   git clone https://github.com/Prarthana-Weerasinghe/configuration-server-repo
    ``
 
 2. Start **Config Server** and **Eureka Server**.
